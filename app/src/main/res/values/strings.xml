@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">Calculator</string>
+
+    <!-- Title -->
+    <string name="calculator_title">Calculator</string>
+
+    <!-- Numbers -->
+    <string name="number_0">0</string>
+    <string name="number_1">1</string>
+    <string name="number_2">2</string>
+    <string name="number_3">3</string>
+    <string name="number_4">4</string>
+    <string name="number_5">5</string>
+    <string name="number_6">6</string>
+    <string name="number_7">7</string>
+    <string name="number_8">8</string>
+    <string name="number_9">9</string>
+
+    <!-- Operators -->
+    <string name="operator_add">+</string>
+    <string name="operator_subtract">-</string>
+    <string name="operator_multiply">×</string>
+    <string name="operator_divide">÷</string>
+
+    <!-- Actions -->
+    <string name="action_clear">C</string>
+    <string name="action_equals">=</string>
+    <string name="action_decimal">.</string>
+    <string name="action_delete">DEL</string>
+
+    <!-- Display -->
+    <string name="display_default">0</string>
+    <string name="display_placeholder">Enter calculation</string>
+
+    <!-- Error Messages -->
+    <string name="error_enter_number_first">Enter a number first</string>
+    <string name="error_no_expression">No expression to calculate</string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+    <string name="error_invalid_expression">Invalid expression</string>
+
+    <!-- Content Descriptions (for accessibility) -->
+    <string name="cd_number_button">Number button</string>
+    <string name="cd_operator_button">Operator button</string>
+    <string name="cd_clear_button">Clear button</string>
+    <string name="cd_equals_button">Equals button</string>
+    <string name="cd_display">Calculator display</string>
+</resources>

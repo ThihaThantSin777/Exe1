@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#6366F1</color>
+    <color name="primary_dark">#4F46E5</color>
+    <color name="primary_light">#818CF8</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#10B981</color>
+    <color name="secondary_dark">#059669</color>
+    <color name="secondary_light">#34D399</color>
+
+    <!-- Background Colors - Lighter gradients -->
+    <color name="background">#1E293B</color>
+    <color name="background_gradient_start">#1E293B</color>
+    <color name="background_gradient_mid">#334155</color>
+    <color name="background_gradient_end">#475569</color>
+
+    <!-- Surface & Display - Lighter -->
+    <color name="surface">#334155</color>
+    <color name="display_background">#475569</color>
+
+    <!-- Button Colors - More vibrant and lighter -->
+    <color name="number_button">#64748B</color>
+    <color name="operator_button">#8B5CF6</color>
+    <color name="clear_button">#F43F5E</color>
+    <color name="equals_button">#14B8A6</color>
+    <color name="delete_button">#F59E0B</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="expression_text">#C7D2FE</color>
+    <color name="expression_placeholder">#94A3B8</color>
+    <color name="error_text">#FCA5A5</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_glow">#A78BFA</color>
+    <color name="accent_mint">#5EEAD4</color>
+    <color name="accent_coral">#FB7185</color>
+
+    <!-- Basic Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Shadow/Overlay Colors -->
+    <color name="shadow_light">#1A8B5CF6</color>
+    <color name="shadow_dark">#40000000</color>
+    <color name="overlay_dark">#CC1E293B</color>
+</resources>

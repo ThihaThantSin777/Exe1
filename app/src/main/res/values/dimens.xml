@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Padding & Margins -->
+    <dimen name="padding_screen">24dp</dimen>
+    <dimen name="padding_card">24dp</dimen>
+    <dimen name="padding_vertical_header">16dp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">12dp</dimen>
+    <dimen name="spacing_large">20dp</dimen>
+    <dimen name="spacing_extra_large">16dp</dimen>
+
+    <!-- Button Dimensions -->
+    <dimen name="button_height">75dp</dimen>
+    <dimen name="button_corner_radius">20dp</dimen>
+    <dimen name="button_elevation_default">4dp</dimen>
+    <dimen name="button_elevation_special">12dp</dimen>
+
+    <!-- Display Card -->
+    <dimen name="display_height">200dp</dimen>
+    <dimen name="display_corner_radius">28dp</dimen>
+    <dimen name="display_elevation">20dp</dimen>
+
+    <!-- Text Sizes -->
+    <dimen name="text_size_title">32sp</dimen>
+    <dimen name="text_size_result">52sp</dimen>
+    <dimen name="text_size_expression">28sp</dimen>
+    <dimen name="text_size_error">16sp</dimen>
+    <dimen name="text_size_button">28sp</dimen>
+
+    <!-- Icon & Indicator -->
+    <dimen name="indicator_size">12dp</dimen>
+    <dimen name="indicator_blur">8dp</dimen>
+</resources>
